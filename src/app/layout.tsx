@@ -17,24 +17,28 @@ const solway = Solway({
 });
 
 export const metadata: Metadata = {
-  title: "Jatin Bhall | Full-Stack Developer Portfolio",
-  description: "Welcome to the portfolio of Jatin Bhall — a passionate full-stack developer showcasing projects, skills, and experience in modern web development.",
-};
-
+  title: "Jatin Bhall | Full-Stack & Frontend Developer Portfolio",
+  description:
+    "Portfolio of Jatin Bhall — Full-Stack (MERN) and Frontend (React & Next.js) Developer with 2.5+ years of experience building scalable web applications, Node.js/Express microservices, MongoDB/PostgreSQL backends, and pixel-perfect UIs.",
+  icons: {
+    icon: "/favicon.png",
+  },
+}
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: React.ReactNode
 }>) {
   return (
     <html lang="en">
       <body
-        className={` ${solway.variable}  ${poppins.variable} !font-gaegu antialiased bg-repeat bg-[url(/images/bg-image.svg)]`}>
+        className={`${solway.variable} ${poppins.variable} !font-gaegu antialiased bg-white text-primaryText bg-repeat bg-[url(/images/bg-image.svg)]`}
+      >
         {children}
         <Navbar />
       </body>
     </html>
-  );
+  )
 }
 
