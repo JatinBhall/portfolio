@@ -100,13 +100,14 @@ export default function AboutPage() {
           </div>
 
           <div className="relative w-full">
-            <div className="relative w-full h-[300px] sm:h-[420px] rounded-3xl overflow-hidden bg-white shadow-sm">
+            <div className="relative w-full h-[300px] sm:h-[460px] rounded-3xl overflow-hidden bg-white shadow-sm border border-borderSubtle">
               <Image
-                src={SITE_DATA.avatar}
-                alt={SITE_DATA.fullName}
+                src={SITE_DATA.aboutPhoto.src}
+                alt={SITE_DATA.aboutPhoto.alt}
                 fill
                 priority
-                className="object-cover object-top grayscale"
+                sizes="(max-width: 768px) 100vw, 720px"
+                className={`object-cover ${SITE_DATA.aboutPhoto.position} grayscale`}
               />
             </div>
 
