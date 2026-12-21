@@ -1,62 +1,59 @@
 [
-    {
-        "uid":101,
-        "name": "Dummy project",
-        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
-        "intro": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "challenge": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "solution": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "conclusion": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "images": [
-            "image-testing.jpg",
-            "image-testing.jpg",
-            "image-testing.jpg",
-            "image-testing.jpg"
-        ]
-    },
-    {
-        "uid":102,
-        "name": "Dummy project",
-        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
-        "intro": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "challenge": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "solution": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "conclusion": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "images": [
-            "image-testing.jpg",
-            "image-testing.jpg",
-            "image-testing.jpg",
-            "image-testing.jpg"
-        ]
-    },
-    {
-        "uid":103,
-        "name": "Dummy project",
-        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
-        "intro": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "challenge": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "solution": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "conclusion": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "images": [
-            "image-testing.jpg",
-            "image-testing.jpg",
-            "image-testing.jpg",
-            "image-testing.jpg"
-        ]
-    },
-    {
-        "uid":104,
-        "name": "Dummy project",
-        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
-        "intro": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "challenge": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "solution": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "conclusion": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        "images": [
-            "image-testing.jpg",
-            "image-testing.jpg",
-            "image-testing.jpg",
-            "image-testing.jpg"
-        ]
-    }
+  {
+    "uid": 101,
+    "slug": "distilled-books",
+    "category": "FULL STACK",
+    "name": "Distilled Books",
+    "liveUrl": "https://www.distilledbooks.com/",
+    "coverPosition": "object-right scale-[1.28] origin-right",
+    "description": "Full-stack book summary ecosystem built with Next.js, Supabase, LemonSqueezy subscription webhooks, and a multi-role publishing admin portal.",
+    "intro": "Distilled Books is a cross-platform micro-learning product built at Sookshum Labs that turns bestselling nonfiction books into 15–20 minute text and audio summaries. Across the ecosystem, I built the public Next.js web catalog (categories, relational book & chapter pages, and the /download-app QR funnel), the authenticated subscriber web app, and an internal role-based Admin CMS.",
+    "challenge": "The platform needed a fast public web catalog to drive discovery and mobile app installs while powering paid web subscriptions and a safe editorial workflow. Multiple admin tiers had to upload text summaries, chapters, and audio files, route drafts through peer review before publishing, and keep subscription entitlements synced in real time across web and mobile.",
+    "solution": "I engineered the Next.js App Router frontend (Tailwind CSS + MUI) backed by Supabase PostgreSQL and signed Supabase Storage URLs for book artwork and chapter audio. For monetization, I integrated LemonSqueezy checkout and webhook handlers inside the subscriber web app to automate plan activation and billing lifecycle updates. I also built the multi-role Admin web app (superadmin, admin, content-admin) with chapter/audio uploads, pre-publish review approvals, and hierarchical admin management.",
+    "conclusion": "Delivered an end-to-end production web platform complementing the live iOS and Android Distilled Books apps. The project brought together SEO-friendly catalog discovery, relational Supabase data modeling, LemonSqueezy payment webhooks, and strict multi-role authorization in one cohesive architecture.",
+    "images": [
+      "projects/distilled-books/cover.png",
+      "projects/distilled-books/categories.png",
+      "projects/distilled-books/book-detail.png",
+      "projects/distilled-books/download-app.png"
+    ]
+  },
+  {
+    "uid": 102,
+    "slug": "stepnax-healthcare",
+    "category": "FULL STACK",
+    "name": "Stepnax Healthcare",
+    "liveUrl": "https://www.stepnaxhealthcare.in/",
+    "coverPosition": "object-[38%_center]",
+    "description": "Full-stack B2B pharmaceutical platform featuring a dynamic product catalog, franchise inquiry workflows, email lead handling, and an admin portal.",
+    "intro": "Stepnax Healthcare is an ISO 9001:2015 certified PCD Pharma Franchise and Third-Party Manufacturing company offering 500+ formulations across India alongside subsidiary divisions Zadros Biotech and Medikler Pharmaceuticals. I built both the React + Tailwind CSS v4 frontend and the Express.js backend powering dynamic catalog delivery, lead capture, and admin management.",
+    "challenge": "The business needed a credible digital presence where franchise and manufacturing partners could browse packaging across dozens of medicine formulations, download PDF product lists, and submit leads—while giving non-technical staff an authenticated way to add or remove product entries and receive inquiry notifications without developer help.",
+    "solution": "I built a fast React + Vite + Tailwind CSS v4 web app featuring an auto-advancing hero slider, a dynamic product carousel, a 3-column /products catalog grid, PDF brochure downloads, and an Inquiry Now lead form wired to Express.js inquiry email and lead handling on Render. Behind the /login admin route, I implemented authenticated product CRUD backed by ImageKit media storage so the team can manage catalog items in real time.",
+    "conclusion": "Replaced static brochure sharing with a maintainable full-stack B2B portal that streamlined franchise lead generation and gave Stepnax's team direct control over their live pharmaceutical catalog across desktop and mobile devices.",
+    "images": [
+      "projects/stepnax-healthcare/cover.png",
+      "projects/stepnax-healthcare/inquiry.png",
+      "projects/stepnax-healthcare/products.png",
+      "projects/stepnax-healthcare/divisions.png"
+    ]
+  },
+  {
+    "uid": 103,
+    "slug": "headway-webapp",
+    "category": "FRONTEND",
+    "name": "Headway Web App",
+    "liveUrl": "https://headway-webapp.vercel.app/",
+    "coverPosition": "object-top",
+    "description": "Interactive Next.js frontend showcase featuring a goal-based audio & key-point player, reading-pace calculator, and 28-day challenge timeline.",
+    "intro": "Headway Web App is an interactive frontend engineering showcase built with Next.js App Router and Tailwind CSS to recreate a modern micro-learning experience. Every section focuses on responsive layout precision, smooth transitions, and stateful client-side widgets.",
+    "challenge": "Rebuilding multiple data-driven interactive sections in a single smooth scrolling experience—such as an audio summary player synced to paginated key points, a reading-time calculator with dynamically aligned SVG pointers, infinite press marquees, and a serpentine 28-day challenge grid—required clean component state management and careful responsive layout engineering.",
+    "solution": "I built modular Next.js client components including a selectable goal carousel paired with local .wav audio playback and 8-page key-point navigation, an interactive daily-minutes calculator (2 to 45 min/day dynamically updating projected monthly titles), a 28-day challenge timeline with category switching, and expandable learner reviews.",
+    "conclusion": "Demonstrated high-craft frontend engineering, custom UI polish, and interactive widget state handling in Next.js and Tailwind CSS, serving as a strong visual and technical companion to production learning products like Distilled Books.",
+    "images": [
+      "projects/headway-webapp/cover.png",
+      "projects/headway-webapp/audio-player.png",
+      "projects/headway-webapp/calculator.png",
+      "projects/headway-webapp/challenges.png"
+    ]
+  }
 ]

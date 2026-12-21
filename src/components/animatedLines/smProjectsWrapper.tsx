@@ -1,16 +1,33 @@
-import React from 'react'
+import React from "react"
 
-function SMProjectsWrapper({className}:{className:string}) {
-    return (
-
-        <svg 
-        className={className}
-        width="291" height="344" viewBox="-2 -2 291 344" fill="none" id="svg2058562467_392">
-            <path d="M285.51 0.680054C285.88 84.1501 285.73 246.05 286.11 329.52C286.11 331.17 285.79 333.28 284.19 333.67C202.9 329.67 98.3798 331.98 17.3498 339.6C11.7498 340.13 6.09977 339.68 0.509766 339.01" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"></path>
-            <path d="M3.40982 347.45C-4.10018 258.92 6.05982 90.19 3.47982 0.840024C81.2098 -1.15998 187.89 6.26002 265.64 6.46002" stroke="#474747" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"></path>
-        </svg>
-    )
+function SMProjectsWrapper({ className }: { className: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="-6 -6 303 358"
+      preserveAspectRatio="none"
+      fill="none"
+      style={{ overflow: "visible" }}
+      aria-hidden="true"
+    >
+      <path
+        d="M285.51 -2C285.88 84 285.73 246 286.11 334C286.11 336 285.79 338 284.19 338.5C202.9 334.5 98.38 336.5 17.35 342C11.75 342.5 3 342 -3 341"
+        stroke="currentColor"
+        strokeWidth="3"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        vectorEffect="non-scaling-stroke"
+      />
+      <path
+        d="M3.41 347.45C-4.1 258.92 6.06 90.19 3.48 -2C81.21 -3 187.89 5.5 290 5.5"
+        stroke="currentColor"
+        strokeWidth="3"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        vectorEffect="non-scaling-stroke"
+      />
+    </svg>
+  )
 }
 
 export default SMProjectsWrapper
-

@@ -1,43 +1,59 @@
-"use client"
-
-import ProjectCard, { ProjectData } from '@/components/home/projectsSection/projectCard';
-import Link from 'next/link'
-import { useRouter } from 'next/navigation';
-import React from 'react'
+import ScrollReveal from "@/components/commonComponents/scrollReveal"
+import Footer from "@/components/footer"
+import ProjectCard, {
+  ProjectData,
+} from "@/components/home/projectsSection/projectCard"
 import projectsData from "@/data/projectsData.json"
+import type { Metadata } from "next"
+import Link from "next/link"
+import React from "react"
 
-function Page() {
-
-  const router = useRouter();
-  const projectComponents: Array<React.ReactNode> = []
-
-  projectsData.map((project: ProjectData) => {
-    projectComponents.push(<ProjectCard data={project} />);
-  });
-
-
-  return (
-    <div className=''>
-      <div className='max-width w-full flex flex-col items-start gap-[100px] mx-auto mb-[200px]' >
-        {/* header */}
-        <div className='flex flex-col justify-center items-start py-24'>
-          <div className='flex justify-center items-center gap-[10px] '>
-            <Link href={"/"} className='text-primaryText text-2xl font-bold leading-[28px]'>Home</Link>
-            <p className='text-primaryText text-2xl font-bold leading-[28px]'>/</p>
-            <p className='text-gray  text-2xl font-bold leading-[28px]'>Projects</p>
-          </div>
-          <div className='font-solway font-bold text-[52px] leading-16 text-primaryText mt-16'>Projects</div>
-          <div className='text-xl leading-[28px] text-primaryText mt-6'>A selection of my work.</div>
-        </div>
-
-{/* projects */}
-        <div className='flex flex-col justify-center items-center gap-[64px]'>
-          {projectComponents}
-        </div>
-
-      </div>
-    </div>
-  )
+export const metadata: Metadata = {
+  title: "Projects | Jatin Bhall",
+  description: "A selection of my web development and UI engineering work.",
 }
 
-export default Page
+export default function ProjectsPage() {
+  const projects = projectsData as ProjectData[]
+
+  return (
+    <main className="w-full px-4 pt-16 sm:pt-24 pb-[160px] md:pb-[180px] flex flex-col items-center">
+      <div className="max-width w-full flex flex-col items-start gap-[80px] md:gap-[100px]">
+        {/* Header */}
+        <div className="flex flex-col justify-center items-start">
+          <nav
+            aria-label="Breadcrumb"
+            className="flex items-center gap-[10px] text-2xl font-bold leading-[28px]"
+          >
+            <Link href="/#home" className="text-primaryText hover:underline">
+              Home
+            </Link>
+            <span className="text-primaryText">/</span>
+            <span className="text-gray">Projects</span>
+          </nav>
+
+          <h1 className="font-solway font-bold text-[42px] sm:text-[52px] leading-[1.2] text-primaryText mt-12">
+            Projects
+          </h1>
+          <p className="text-xl leading-[28px] text-gray mt-4">
+            A selection of my work.
+          </p>
+        </div>
+
+        {/* Projects list */}
+        <div className="w-full flex flex-col justify-center items-center gap-[64px]">
+          {projects.map((project) => (
+            <ScrollReveal
+              key={project.uid}
+              className="w-full flex justify-center"
+            >
+              <ProjectCard data={project} />
+            </ScrollReveal>
+          ))}
+        </div>
+
+        <Footer />
+      </div>
+    </main>
+  )
+}

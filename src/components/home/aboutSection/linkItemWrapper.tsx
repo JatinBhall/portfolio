@@ -17,7 +17,8 @@ function LinkItemWrapper({
 
   return (
     <Link
-    target='_blank'
+      target={href.startsWith("http") ? "_blank" : undefined}
+      rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
       href={href}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
